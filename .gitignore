@@ -3,3 +3,11 @@ Cargo.lock
 *.dylib
 *.so
 *.dll
+.env
+.env.*
+!.env.example
+client_secret*.json
+*client_secret*.json
+*.pem
+*.key
+*credentials*.json
