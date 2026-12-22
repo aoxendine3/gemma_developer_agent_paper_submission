@@ -115,3 +115,7 @@ python3 hexcell/lattice.py
 # License
 
 Distributed under the Apache 2.0 License. See `LICENSE` for details.
+
+## Licensing
+
+Apache License 2.0. See [`LICENSE`](LICENSE).
